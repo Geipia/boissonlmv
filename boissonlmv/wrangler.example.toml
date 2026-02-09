@@ -1,0 +1,33 @@
+# Configuration d'exemple pour wrangler.toml
+# À utiliser après avoir créé les KV namespaces
+
+name = "boisson-lmv"
+main = "src/index.js"
+compatibility_date = "2024-12-16"
+
+# Les routes (optionnel - utiliser si vous avez un domaine personnalisé)
+# routes = [
+#   { pattern = "boisson-lmv.example.com/*", zone_name = "example.com" }
+# ]
+
+# Configuration de la variable d'environnement (optionnel)
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+[env.staging]
+vars = { ENVIRONMENT = "staging" }
+
+# KV Namespace binding
+# Remplacer les IDs avec ceux reçus lors de la création des namespaces
+[[kv_namespaces]]
+binding = "ORDERS"
+id = "REMPLACER_PAR_ID_PRODUCTION"
+preview_id = "REMPLACER_PAR_ID_PREVIEW"
+
+# Limites et timeouts (optionnel)
+# [limits]
+# cpu = 50
+
+# Triggers cron (optionnel - pour des tâches planifiées)
+# [[triggers.crons]]
+# cron = "0 12 15 * *"  # Exécuter tous les 15 du mois à 12h

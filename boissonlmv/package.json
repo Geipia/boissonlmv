@@ -1,0 +1,16 @@
+{
+  "name": "boisson-lmv",
+  "version": "1.0.0",
+  "description": "Application de commande de boissons pour Cloudflare Worker",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "wrangler dev",
+    "dev": "wrangler dev",
+    "deploy": "wrangler publish",
+    "publish": "wrangler publish"
+  },
+  "keywords": ["cloudflare", "worker", "drinks"],
+  "author": "",
+  "license": "MIT"
+}

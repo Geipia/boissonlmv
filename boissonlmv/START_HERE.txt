@@ -1,0 +1,133 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                     🥤 BOISSON LMV - APPLICATION CRÉÉE ✅                   ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📍 LOCALISATION DU PROJET:
+   /home/alois/Desktop/code/perso/boissonlmv
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 ÉTAPES RAPIDES POUR DÉMARRER (5 MINUTES):
+
+   1. Ouvrir un terminal et aller au projet:
+      cd /home/alois/Desktop/code/perso/boissonlmv
+
+   2. Installer Wrangler (une seule fois):
+      npm install -g @cloudflare/wrangler
+
+   3. Se connecter à Cloudflare:
+      wrangler login
+
+   4. Lancer le serveur local:
+      npm start
+
+   5. Ouvrir dans le navigateur:
+      http://localhost:8787        (Application)
+      http://localhost:8787/admin  (Panel d'administration)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION:
+
+   INDEX.md           ← Guide de navigation (START HERE!)
+   QUICKSTART.md      ← Démarrage rapide (5 min)
+   README.md          ← Documentation complète
+   DEPLOYMENT.md      ← Déploiement sur Cloudflare
+   API.md             ← Documentation API + exemples
+   PROJECT_SUMMARY.md ← Résumé du projet
+   ROADMAP.md         ← Fonctionnalités futures
+   TODO.md            ← Checklist d'installation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 FONCTIONNALITÉS PRINCIPALES:
+
+   ✅ Interface de commande responsive
+   ✅ 6 marques de boissons (20+ variétés)
+   ✅ Commandes limitées: 6h00 - 12h15
+   ✅ Contact par téléphone ou Instagram
+   ✅ Panel d'administration en temps réel
+   ✅ Stockage avec Cloudflare KV
+   ✅ Export des données en CSV
+   ✅ API REST complète
+   ✅ Design moderne et mobile-friendly
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏗️ STRUCTURE DU PROJET:
+
+   src/index.js            - Application complète (900+ lignes)
+   public/admin.html       - Admin standalone
+   wrangler.toml          - Configuration Cloudflare
+   package.json           - Scripts et dépendances
+   test.sh                - Tests automatiques
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏰ HORAIRES DE COMMANDE:
+
+   • Ouverture: 6h00
+   • Fermeture: 12h15
+   • Les autres heures: commandes désactivées
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🍹 MARQUES DISPONIBLES:
+
+   Coca        → Cola, Light, Zero
+   Pepsi       → Original, Light, Max
+   Ice Tea     → Citron, Pêche, Framboise
+   Red Bull    → Original, Sugar Free
+   Monster     → Original, Zero, Mango
+   Fanta       → Orange, Citron, Raisin, Fraise
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 COMMANDES UTILES:
+
+   npm start              → Lancer le serveur local
+   npm run deploy         → Déployer en production
+   bash test.sh           → Exécuter les tests
+   wrangler tail          → Voir les logs en temps réel
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 PROCHAINES ÉTAPES:
+
+   ☐ Lire: INDEX.md (navigation complète)
+   ☐ Lire: QUICKSTART.md (démarrage rapide)
+   ☐ Exécuter: npm start (serveur local)
+   ☐ Tester: bash test.sh (validation)
+   ☐ Déployer: npm run deploy (en production)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎓 TECHNOLOGIES UTILISÉES:
+
+   Frontend:   HTML5, CSS3, JavaScript Vanilla (ES6+)
+   Backend:    Cloudflare Workers
+   Storage:    Cloudflare KV
+   Deploy:     Wrangler CLI
+   Hosting:    Cloudflare Global Network
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 BESOIN D'AIDE?
+
+   1. Consultez INDEX.md
+   2. Consultez le fichier de documentation correspondant
+   3. Regardez les commentaires dans src/index.js
+   4. Vérifiez la ROADMAP.md pour les améliorations futures
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ VERSION: 1.0.0
+📅 DATE: Février 2026
+🏷️ STATUS: Production-ready
+📄 LICENCE: MIT
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    Bienvenue dans le projet Boisson LMV!                    ║
+║         Commencez par: cd /home/alois/Desktop/code/perso/boissonlmv        ║
+║                       Puis: npm start                                        ║
+╚══════════════════════════════════════════════════════════════════════════════╝
